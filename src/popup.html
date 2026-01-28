@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Translator</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <div class="lang-row">
+        <select id="sourceLang"></select>
+        <span class="arrow" aria-hidden="true">→</span>
+        <select id="targetLang"></select>
+      </div>
+      <div class="field">
+        <input id="inputText" type="text" placeholder="输入要翻译的文本" />
+        <button id="translateButton" type="button">翻译</button>
+      </div>
+      <p id="outputText" class="result"></p>
+    </main>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>
